@@ -8,7 +8,7 @@ macnocker is **free to download and use.**
 
 ## Download
 
-**[Download macnocker 1.0.0](download/macnocker-1.0.0.zip)** (click the link, then click the download button on the right side of the page)
+**[⬇️ Download macnocker](https://github.com/kingkumi/macnocker/releases/latest/download/macnocker.zip)**
 
 ## Requirements
 
